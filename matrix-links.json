@@ -1,0 +1,37 @@
+{
+  "exclude": [
+    "ouyijiaoyisuo.org"
+  ],
+  "homeMax": 3,
+  "innerMax": 1,
+  "targets": [
+    {
+      "url": "https://web.okooyi.com/",
+      "anchors": [
+        "欧易网页版访问入口",
+        "OKX 网页版最新通道",
+        "欧易电脑版与网页端入口"
+      ],
+      "prefix": "延伸入口："
+    },
+    {
+      "url": "https://okapp.korcareport.com/",
+      "anchors": [
+        "欧易 App 下载与安装指引",
+        "OKX 安卓与苹果版下载",
+        "欧易全品牌手机安装教程"
+      ],
+      "prefix": "客户端参考："
+    },
+    {
+      "url": "https://oyxiazai.blacklock.org/",
+      "anchors": [
+        "欧易最新下载网址通道",
+        "OKX 客户端安装包入口",
+        "欧易下载与开户指南"
+      ],
+      "prefix": "相关通道："
+    }
+  ],
+  "overrides": {}
+}
