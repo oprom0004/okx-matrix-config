@@ -19,6 +19,11 @@
       "url": "https://oyxiazai.blacklock.org/",
       "anchors": ["oyxiazai.blacklock.org"],
       "prefix": "相关入口："
+    },
+    {
+      "url": "https://oyipc.filbi.net/",
+      "anchors": ["oyipc.filbi.net"],
+      "prefix": "相关入口："
     }
   ],
   "overrides": {}
